@@ -1,0 +1,10 @@
+name: mini probe (caller)
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  call:
+    uses: whatsnowplaying/wnp-ci/.github/workflows/mini-probe.yml@main

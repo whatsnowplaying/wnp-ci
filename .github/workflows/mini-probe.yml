@@ -1,0 +1,13 @@
+name: mini probe (called)
+
+on:
+  workflow_call:
+
+permissions: {}
+
+jobs:
+  probe:
+    runs-on: [self-hosted, macos_arm_15]
+    timeout-minutes: 5
+    steps:
+      - run: echo "picked up by ${RUNNER_NAME}"
